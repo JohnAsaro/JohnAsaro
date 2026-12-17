@@ -1,37 +1,12 @@
-<div id="toc">
-  <ul style="list-style: none">
-    <summary>
-      <h1> Hello! I'm John :) </h1>
-    </summary>
-  </ul>
-</div>
-
----
+# Hello! I'm John :)
 
 ### 💜 About Me:
 
-Hello! I am John, if you are on this page, hopefully you are interested in some of my projects. I love to build stuff, mostly AI systems that learn to solve complex problems overtime. I am a former researcher at [AALL](https://github.com/ConnAALL), and a recent CS graduate from Connecticut College.
+If you are on this page, hopefully you are interested in some of my projects. I enjoy building things, most of my public projects can be found either here or on my website. I am a former researcher at [AALL](https://github.com/ConnAALL), and a recent CS graduate from Connecticut College. 
 
 ---
 
-### 📝 Publications:
-
-I have two publications that were presented at [ECTA 2025](https://ecta.scitevents.org/)!
-
-You can check them out here:
-
-1. [Niching Agents in The Core](https://www.researchgate.net/publication/393960007_Niching_Agents_in_The_Core?_tp=eyJjb250ZXh0Ijp7InBhZ2UiOiJwcm9maWxlIiwicHJldmlvdXNQYWdlIjpudWxsLCJwb3NpdGlvbiI6InBhZ2VDb250ZW50In19), and its [corresponding codebase](https://github.com/ConnAALL/core-niching).
-2. [Decentralized Evolution of Hexapod Gaits with Independent Leg Controllers](https://www.researchgate.net/publication/393964860_Decentralized_Evolution_of_Hexapod_Gaits_with_Independent_Leg_Controllers), and its [corresponding codebase](https://github.com/JohnAsaro/Learning-Isolated-Individual-Leg-Control-on-a-Hexapod).
-
----
-
-### 👁️ Other Projects:
-
-The project I am most proud of currently is [Viz Ikemen](https://github.com/JohnAsaro/viz-ikemen), which is a visual reinforcement learning platform for the game Ikemen GO, similiar to VizDoom. 
-
----
-
-### 🔗 Let's Connect!
+### Let's Connect!
 Feel free to reach out to me through email or LinkedIn if you want to connect!  
 
 <a href="mailto:jasaro@conncoll.edu" target="_blank"><img align="left" alt="Email" width="26px" src="https://cdn-icons-png.flaticon.com/512/281/281769.png" style="margin-right: 10px;" /></a>
